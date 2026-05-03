@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+#root {
+  margin: 0;
+}
+
+@theme {
+  --color-primary-blue: #015FC1;
+}
